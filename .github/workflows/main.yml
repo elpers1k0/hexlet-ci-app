@@ -29,8 +29,6 @@ jobs:
         uses: jdx/mise-action@v5.6.0
       - name: Setup dependencies
         run: mise run setup
-      - name: Fail before test
-        run: exit 1
       - name: Test
         run: mise run test
 
