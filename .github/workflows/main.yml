@@ -32,6 +32,24 @@ jobs:
       - name: Test
         run: mise run test
 
+  parallel-demo:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Setup mise
+        uses: jdx/mise-action@v5.6.0
+      - name: Setup dependencies
+        run: mise run setup
+      - name: Test
+        id: tests
+        background: true
+        run: mise run test
+      - name: Lint
+        run: mise run lint
+      - name: Wait for tests
+        wait: tests
+
   verify:
     name: CI result
     runs-on: ubuntu-26.04
