@@ -37,6 +37,9 @@ run = "pnpm start"
 description = "Собрать приложение"
 run = "pnpm run build"
 
+[tasks.serve-demo]
+run = "node demo-server.js"
+
 [tasks.check]
 description = "Все проверки, тот же набор, что гоняет CI"
 run = "hk check --all"
