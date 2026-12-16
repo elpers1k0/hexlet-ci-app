@@ -52,3 +52,7 @@ Branch test
 =======
 Check paths filter
 >>>>>>> main
+
+## CI training note
+
+This branch demonstrates safe printing of a pull request title in GitHub Actions.
